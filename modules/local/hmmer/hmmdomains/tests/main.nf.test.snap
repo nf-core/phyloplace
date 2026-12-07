@@ -15,7 +15,7 @@
                         {
                             "id": "rank"
                         },
-                        "rank.hmmarchitectures.tsv.gz:md5,d990fe902cfc21296b92b128930b32ca"
+                        "rank.hmmarchitectures.tsv.gz:md5,b914cd00414bb7c0a9f8139cb76e4ff6"
                     ]
                 ],
                 "2": [
@@ -26,7 +26,7 @@
                         {
                             "id": "rank"
                         },
-                        "rank.hmmarchitectures.tsv.gz:md5,d990fe902cfc21296b92b128930b32ca"
+                        "rank.hmmarchitectures.tsv.gz:md5,b914cd00414bb7c0a9f8139cb76e4ff6"
                     ]
                 ],
                 "domains": [
@@ -42,10 +42,10 @@
                 ]
             }
         ],
-        "timestamp": "2026-09-12T08:57:32.322691945",
+        "timestamp": "2026-12-07T12:23:21.16501485",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.6"
+            "nextflow": "26.10.7"
         }
     },
     "hmmdomains - QcrCC": {
@@ -113,7 +113,7 @@
                         {
                             "id": "rank"
                         },
-                        "rank.hmmarchitectures.tsv.gz:md5,dd5a789438d0b3e95082277909913f99"
+                        "rank.hmmarchitectures.tsv.gz:md5,8c2493899d290bac6736d955a88287bb"
                     ]
                 ],
                 "2": [
@@ -124,7 +124,7 @@
                         {
                             "id": "rank"
                         },
-                        "rank.hmmarchitectures.tsv.gz:md5,dd5a789438d0b3e95082277909913f99"
+                        "rank.hmmarchitectures.tsv.gz:md5,8c2493899d290bac6736d955a88287bb"
                     ]
                 ],
                 "domains": [
@@ -140,10 +140,10 @@
                 ]
             }
         ],
-        "timestamp": "2026-09-12T08:57:22.317286431",
+        "timestamp": "2026-12-07T12:22:38.437536654",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.6"
+            "nextflow": "26.10.7"
         }
     }
 }

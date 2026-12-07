@@ -65,6 +65,8 @@ nextflow_process {
             assertAll(
                 { assert process.success },
                 { assert path(process.out.architectures[0][1]).linesGzip[1].split('\t')[2,4] == ['4', 'PF13442|PF00034|PF13442|PF00034'] },
+                // residues 48-127 and 149-227, each counted once
+                { assert path(process.out.architectures[0][1]).linesGzip[1].split('\t')[3] == '159' },
                 { assert snapshot(process.out).match() }
             )
         }
@@ -74,9 +76,9 @@ nextflow_process {
         when {
             process {
                 """
-                input[0] = channel.of('# no hits')
-                    .collectFile(name: 'PF00034.domtbl', newLine: true)
-                    .map { f -> [ [ id: 'rank' ], [ f ] ] }
+                def domtbl = file("\${workflow.workDir}/PF00034.domtbl.gz")
+                new java.util.zip.GZIPOutputStream(domtbl.newOutputStream()).withWriter { w -> w << '# no hits\\n' }
+                input[0] = [ [ id: 'rank' ], [ domtbl ] ]
                 input[1] = 0.2
                 """
             }
@@ -87,6 +89,33 @@ nextflow_process {
                 { assert process.success },
                 { assert path(process.out.domains[0][1]).linesGzip.size() == 1 },
                 { assert path(process.out.architectures[0][1]).linesGzip.size() == 1 }
+            )
+        }
+    }
+
+    // A hit nested in another, in a target whose name has a quote and starts like the output prefix
+    test("hmmdomains - nested hit, target named rank.x'y") {
+        when {
+            process {
+                """
+                def domtbl = file("\${workflow.workDir}/rank.x'y.domtbl.gz")
+                new java.util.zip.GZIPOutputStream(domtbl.newOutputStream()).withWriter { w ->
+                    w << 'seq - 100 big - 90 1e-30 90 0 1 1 1e-30 1e-30 90 0 1 90 11 90 11 90 0.9 -\\n'
+                    w << 'seq - 100 small - 20 1e-5 20 0 1 1 1e-5 1e-5 20 0 1 20 31 50 31 50 0.9 -\\n'
+                }
+                input[0] = [ [ id: 'rank' ], [ domtbl ] ]
+                input[1] = 1
+                """
+            }
+        }
+
+        then {
+            def row = path(process.out.architectures[0][1]).linesGzip[1].split('\t')
+            assertAll(
+                { assert process.success },
+                { assert row[3] == '80' },
+                { assert row[4] == "rank.x'y:big|rank.x'y:small" },
+                { assert row[5] == "--<rank.x'y:big><rank.x'y:small>--" }
             )
         }
     }

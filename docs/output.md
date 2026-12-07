@@ -74,10 +74,11 @@ The MAFFT alignment strategy keeps the structure of the original reference align
     Where `*.hmmrank.tsv.gz` asks which profile fits a sequence best, this asks which profile fits each _stretch_ of it best, so a sequence carrying several domains keeps one row per domain rather than collapsing to a single hit.
     Each row carries the sequence, the domain's position `i` of `n` along it, the winning profile and model, the domain's own score and E-values, the sequence and profile lengths, and `from`, `to` and `len` for each of the `hmm`, `ali` and `env` coordinate sets.
     See `--domain_max_overlap` for how competing profiles are resolved.
+    No score or E-value threshold is applied, so filter the rows before interpreting them.
   - `*.hmmarchitectures.tsv.gz`: One row per sequence summarising the above: the sequence, its length, how many domains were retained, how many residues they cover between them, the architecture -- those domains' labels in order along the sequence, joined by `|` -- and a sketch of the same arrangement.
     Sequences with the same domain arrangement get the same architecture string, so it groups directly.
     The label is the profile name, or `profile:model` where one profile file holds several models and the name alone wouldn't say what matched.
-    The sketch draws that arrangement to scale for reading rather than parsing, each domain in angle brackets and each dash a twentieth of the sequence left uncovered, so a two-domain protein comes out as something like `----<PF00034>--<PF13442>---`.
+    The sketch draws that arrangement for reading rather than parsing, each domain in angle brackets and each dash a twentieth of the sequence left uncovered (only the gaps are to scale), so a two-domain protein comes out as something like `----<PF00034>--<PF13442>---`.
     A gap shorter than a twentieth still gets one dash rather than disappearing, and domains kept despite overlapping have no gap between them to draw.
 - `duckdb/`
   - `*.tblout.parquet`, `*.domtblout.parquet`: The same combined hit tables, in Parquet format.

@@ -76,7 +76,7 @@ workflow PHYLOPLACE {
     ch_phylosearch_data // channel: [ meta: [ id: string, min_bitscore: int ], data: [ alignmethod: string, hmm: file, extract_hmm: string, refseqfile: fasta, refphylogeny: newick, model: string, taxonomy: tsv, min_query_columns: int, min_reference_coverage: float ] ]
     ch_sequence_fasta   // channel: sequences to search
     save_domtblout      // boolean: also save hmmsearch's per-domain hit table (--domtblout)
-    domain_max_overlap  // double: fraction of the shorter envelope two domain hits may share and still both be kept
+    domain_max_overlap  // float: fraction of the shorter envelope two domain hits may share and still both be kept
     multiqc_config
     multiqc_logo
     multiqc_methods_description

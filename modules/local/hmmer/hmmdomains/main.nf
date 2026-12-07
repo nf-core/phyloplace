@@ -48,14 +48,14 @@ process HMMER_HMMDOMAINS {
                 '\\\\s+', extra = 'merge', convert = FALSE
             ) %>%
             transmute(
-                profile = basename(fname) %>% str_remove('^${prefix}\\\\.') %>% str_remove('\\\\.domtbl\\\\.gz\$'),
+                profile = basename(fname) %>% str_remove('\\\\.domtbl\\\\.gz\$'),
                 accno, model,
                 across(c(tlen, qlen, hmm_from, hmm_to, ali_from, ali_to, env_from, env_to), as.integer),
                 across(c(cevalue, ievalue, score), as.double)
             )
     }
 
-    domains <- bind_rows(lapply(c('${domtblouts.join("','")}'), read_domtbl)) %>%
+    domains <- bind_rows(lapply(list.files(pattern = '\\\\.domtbl\\\\.gz\$'), read_domtbl)) %>%
         # An hmm file may hold several models
         group_by(profile) %>%
         mutate(label = if (n_distinct(model) > 1) paste(profile, model, sep = ':') else profile) %>%
@@ -116,14 +116,17 @@ process HMMER_HMMDOMAINS {
     resolved %>%
         group_by(accno) %>%
         mutate(
+            # Hits may overlap or nest, so measure from the furthest end so far
+            reach = lag(cummax(env_to), default = 0L),
+            new = pmax(0L, env_to - pmax(env_from - 1L, reach)),
             piece = paste0(
-                strrep('-', dashes(env_from - if_else(i == 1L, 0L, lag(env_to)) - 1L, tlen)),
+                strrep('-', dashes(env_from - reach - 1L, tlen)),
                 '<', label, '>',
-                if_else(i == n, strrep('-', dashes(tlen - env_to, tlen)), '')
+                if_else(i == n, strrep('-', dashes(tlen - max(env_to), tlen)), '')
             )
         ) %>%
         summarise(
-            tlen = tlen[1], n_domains = n(), covered = sum(env_len),
+            tlen = tlen[1], n_domains = n(), covered = sum(new),
             architecture = paste(label, collapse = '|'),
             sketch = paste(piece, collapse = ''),
             .groups = 'drop'
@@ -147,7 +150,7 @@ process HMMER_HMMDOMAINS {
     echo 'accno\ti\tn\tprofile\tmodel\tlabel\tscore\tcevalue\tievalue\ttlen\tqlen\thmm_from\thmm_to\thmm_len\tali_from\tali_to\tali_len\tenv_from\tenv_to\tenv_len' > ${prefix}.hmmdomains.tsv
     gzip ${prefix}.hmmdomains.tsv
 
-    echo 'accno\ttlen\tn_domains\tcovered\tarchitecture' > ${prefix}.hmmarchitectures.tsv
+    echo 'accno\ttlen\tn_domains\tcovered\tarchitecture\tsketch' > ${prefix}.hmmarchitectures.tsv
     gzip ${prefix}.hmmarchitectures.tsv
 
     cat <<-END_VERSIONS > versions.yml

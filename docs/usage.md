@@ -235,7 +235,13 @@ accno                   tlen  n_domains  covered  architecture      sketch
 tr|A0R050|A0R050_MYCS2  268   2          153      PF00034|PF13442   ----<PF00034>--<PF13442>---
 ```
 
-The `architecture` column is the one to group or join on; the `sketch` is a scale drawing meant for reading, where each dash stands for a twentieth of the sequence no profile claimed.
+The `architecture` column is the one to group or join on; the `sketch` is meant for reading, where each dash stands for a twentieth of the sequence no profile claimed.
+
+All hits in the per-domain table take part, including weak ones, and a target's `min_bitscore` does not remove any.
+A sequence can therefore get domains that are only noise, so filter on `score` or `ievalue` in `*.hmmdomains.tsv.gz` before interpreting them.
+
+The label of a domain includes the model name (`profile:model`) only when hits to more than one model of the profile file occur in the run.
+For a file with several models, the same sequence can thus be labelled differently in two runs, so compare such runs on the `profile` and `model` columns instead.
 
 ## Placements kept per query sequence
 
