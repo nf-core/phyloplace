@@ -3,9 +3,9 @@
 
 <svg
    fill="#f2f2f2"
-   width="425.91763mm"
+   width="428.56345mm"
    height="159.33472mm"
-   viewBox="5 5 425.91764 159.33471"
+   viewBox="5 5 428.56345 159.33471"
    version="1.1"
    id="svg178"
    inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
@@ -28,9 +28,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:document-units="mm"
      showgrid="false"
-     inkscape:zoom="1.4142136"
-     inkscape:cx="1343.5029"
-     inkscape:cy="254.20489"
+     inkscape:zoom="1"
+     inkscape:cx="651.99998"
+     inkscape:cy="261.49999"
      inkscape:window-width="1920"
      inkscape:window-height="1032"
      inkscape:window-x="0"
@@ -49,8 +49,8 @@
     <inkscape:grid
        type="xygrid"
        id="grid45105"
-       originx="37.964035"
-       originy="-90.183592" />
+       originx="40.60987"
+       originy="-90.183582" />
   </sodipodi:namedview>
   <defs
      id="defs175">
@@ -63,7 +63,7 @@
     <color-profile
        name="Built-in-display"
        xlink:href="../../../../.local/share/icc/edid-2ba92cb5bd5f547ffbd65776dbb8d4ae.icc"
-       id="color-profile2617" />
+       id="color-profile2409" />
     <rect
        x="610.61627"
        y="449.07727"
@@ -137,15 +137,15 @@
        height="104.57098"
        id="rect11907" />
   </defs>
-  <rect id="background" x="5" y="5" width="425.91764" height="159.33471" fill="#2b2b2b"/>
+  <rect id="background" x="5" y="5" width="428.56345" height="159.33471" fill="#2b2b2b"/>
   <g
      inkscape:label="Lager 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(37.964025,-90.183617)">
+     transform="translate(40.609858,-90.183617)">
     <path
        style="display:inline;fill:none;stroke:#ff9914;stroke-width:2.64583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 64.386978,172.5851 h 5.29166 c 4.85578,0 14.55206,4.11929 14.55208,14.55208 l 1e-5,5.29167"
+       d="m 61.741149,172.5851 h 5.29166 c 4.85578,0 14.55206,4.11929 14.55208,14.55208 l 10e-6,5.29167"
        id="path1232-36-5-9-0-8"
        sodipodi:nodetypes="cssc"
        inkscape:label="line_90"
@@ -268,9 +268,9 @@
        style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;white-space:pre;shape-inside:url(#rect302);display:inline;fill:#f2f2f2;fill-opacity:1;stroke:none"><tspan
          x="610.61719"
          y="485.47313"
-         id="tspan2932"><tspan
+         id="tspan2740"><tspan
            style="font-weight:bold;font-size:13.3333px"
-           id="tspan2930">MAFFT</tspan></tspan></text>
+           id="tspan2738">MAFFT</tspan></tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,-5.249159,34.168669)"
@@ -278,19 +278,19 @@
        style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;white-space:pre;shape-inside:url(#rect1686);display:inline;fill:#f2f2f2;fill-opacity:1;stroke:none"><tspan
          x="610.61719"
          y="485.47313"
-         id="tspan2936"><tspan
+         id="tspan2744"><tspan
            style="font-weight:bold;font-size:13.3333px"
-           id="tspan2934">EPA-NG split</tspan></tspan></text>
+           id="tspan2742">EPA-NG split</tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-size:3.52778px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
-       x="37.928673"
+       x="35.282845"
        y="182.72815"
        id="text703"><tspan
          sodipodi:role="line"
          id="tspan701"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.52778px;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';stroke-width:0.264583"
-         x="37.928673"
+         x="35.282845"
          y="182.72815">hmmsearch</tspan></text>
     <g
        id="g3465"
@@ -317,7 +317,7 @@
     </g>
     <path
        style="fill:none;stroke:#ff9914;stroke-width:2.6;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="M 77.187872,172.63763 H 100.11476"
+       d="M 74.542043,172.63763 H 97.468931"
        id="path1533"
        sodipodi:nodetypes="cc" />
     <g
@@ -345,7 +345,7 @@
     </g>
     <path
        style="fill:none;stroke:#24b064;stroke-width:2.6;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 99.844343,172.52835 35.223507,-0.17681"
+       d="m 95.081843,172.52835 39.986007,-0.17681"
        id="path699"
        sodipodi:nodetypes="cc" />
     <circle
@@ -356,7 +356,7 @@
        r="2.6458333" />
     <path
        style="display:inline;fill:none;stroke:#ff9914;stroke-width:2.64583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 100.10573,172.58511 h -5.291662 c -4.85578,0 -14.55206,-4.11929 -14.55208,-14.55208 l -1e-5,-5.29167"
+       d="m 97.459901,172.58511 h -5.291662 c -4.85578,0 -14.55206,-4.11929 -14.55208,-14.55208 l -1e-5,-5.29167"
        id="path8707"
        sodipodi:nodetypes="cssc"
        inkscape:label="line_90"
@@ -365,29 +365,29 @@
        inkscape:export-ydpi="200" />
     <path
        style="fill:none;stroke:#ff9914;stroke-width:2.6;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="M 49.671203,172.63763 H 72.598091"
+       d="M 47.025374,172.63763 H 69.952262"
        id="path9377"
        sodipodi:nodetypes="cc" />
     <circle
        style="fill:#2b2b2b;stroke:#f2f2f2;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;paint-order:stroke markers fill;stop-color:#000000"
        id="circle1535"
-       cx="73.747978"
+       cx="71.10215"
        cy="172.63763"
        r="2.6458333" />
     <text
        xml:space="preserve"
        style="font-size:3.52778px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
-       x="64.046509"
+       x="61.400681"
        y="182.72815"
        id="text1539"><tspan
          sodipodi:role="line"
          id="tspan1537"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.52778px;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';stroke-width:0.264583"
-         x="64.046509"
+         x="61.400681"
          y="182.72815">hmmscore</tspan></text>
     <g
        id="g7728"
-       transform="translate(11.738625,7.5253159)">
+       transform="translate(9.0927926,7.5253159)">
       <g
          id="g3511"
          transform="matrix(0.5625,0,0,0.5625,56.61846,180.22394)">
@@ -438,7 +438,7 @@
     </g>
     <path
        style="display:inline;fill:none;stroke:#f2f2f2;stroke-width:2.64583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 87.993479,193.76602 h -7.9375"
+       d="m 85.34765,193.76602 h -7.9375"
        id="path2500-5-22-2-7"
        sodipodi:nodetypes="cc"
        inkscape:label="end"
@@ -526,9 +526,9 @@
        style="font-style:normal;font-weight:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;white-space:pre;shape-inside:url(#rect5190);display:inline;fill:#f2f2f2;fill-opacity:1;stroke:none"><tspan
          x="610.61719"
          y="461.20976"
-         id="tspan2940"><tspan
+         id="tspan2748"><tspan
            style="font-weight:bold"
-           id="tspan2938">Clustal Omega</tspan></tspan></text>
+           id="tspan2746">Clustal Omega</tspan></tspan></text>
     <path
        style="fill:none;stroke:#ae63fa;stroke-width:2.75716;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 141.21222,191.29546 h 25.78226"
@@ -547,9 +547,9 @@
        style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;white-space:pre;shape-inside:url(#rect5202);display:inline;fill:#f2f2f2;fill-opacity:1;stroke:none"><tspan
          x="610.61719"
          y="485.47313"
-         id="tspan2944"><tspan
+         id="tspan2752"><tspan
            style="font-weight:bold;font-size:13.3333px"
-           id="tspan2942">EPA-NG split</tspan></tspan></text>
+           id="tspan2750">EPA-NG split</tspan></tspan></text>
     <circle
        style="fill:#2b2b2b;stroke:#f2f2f2;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;paint-order:stroke markers fill;stop-color:#000000"
        id="circle5200"
@@ -558,30 +558,39 @@
        r="2.6458333" />
     <path
        style="fill:none;stroke:#ff9914;stroke-width:2.6;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 21.096203,172.63763 h 22.9269"
+       d="m 18.450374,172.63763 h 22.9269"
        id="path8716"
        sodipodi:nodetypes="cc" />
     <circle
        style="fill:#f2f2f2;stroke:#f2f2f2;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;paint-order:stroke markers fill;stop-color:#000000"
        id="circle46692"
-       cx="18.513521"
+       cx="15.867682"
        cy="172.63763"
        r="2.6458333" />
+    <path
+       style="display:inline;fill:none;stroke:#ff9914;stroke-width:2.64583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 40.574481,172.5851 h 5.29166 c 4.85578,0 14.55206,4.11929 14.55208,14.55208 l 10e-6,5.29167"
+       id="path1552"
+       sodipodi:nodetypes="cssc"
+       inkscape:label="line_90"
+       inkscape:export-filename="line_90.svg"
+       inkscape:export-xdpi="200"
+       inkscape:export-ydpi="200" />
     <circle
        style="fill:#2b2b2b;stroke:#f2f2f2;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;paint-order:stroke markers fill;stop-color:#000000"
        id="circle8714"
-       cx="47.289642"
+       cx="44.643814"
        cy="172.63763"
        r="2.6458333" />
     <circle
        style="fill:#f2f2f2;stroke:#f2f2f2;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;paint-order:stroke markers fill;stop-color:#000000"
        id="circle8718"
-       cx="80.426018"
+       cx="77.780197"
        cy="149.88339"
        r="2.6458333" />
     <g
        id="g9597"
-       transform="translate(5.2916667)">
+       transform="translate(2.6458334)">
       <text
          transform="matrix(0.99999851,0.00173357,-0.00171381,0.99999851,0,0)"
          inkscape:export-ydpi="90"
@@ -1038,7 +1047,8 @@
        inkscape:export-xdpi="200"
        inkscape:export-ydpi="200" />
     <g
-       id="g10673">
+       id="g10673"
+       transform="translate(-2.6458322)">
       <g
          id="g9636">
         <g
@@ -1636,7 +1646,7 @@
        style="font-style:normal;font-weight:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;white-space:pre;shape-inside:url(#rect11877);display:inline;fill:#f2f2f2;fill-opacity:1;stroke:none"><tspan
          x="610.61719"
          y="461.20976"
-         id="tspan2946">Clustal Omega</tspan></text>
+         id="tspan2754">Clustal Omega</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,84.018946,102.43116)"
@@ -1644,7 +1654,7 @@
        style="font-style:normal;font-weight:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;white-space:pre;shape-inside:url(#rect11883);display:inline;fill:#f2f2f2;fill-opacity:1;stroke:none"><tspan
          x="610.61719"
          y="461.20976"
-         id="tspan2948">hmmalign</tspan></text>
+         id="tspan2756">hmmalign</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,84.018946,97.139493)"
@@ -1652,7 +1662,7 @@
        style="font-style:normal;font-weight:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;white-space:pre;shape-inside:url(#rect11901);display:inline;fill:#f2f2f2;fill-opacity:1;stroke:none"><tspan
          x="610.61719"
          y="461.20976"
-         id="tspan2950">MAFFT</tspan></text>
+         id="tspan2758">MAFFT</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,72.081685,86.556159)"
@@ -1660,14 +1670,14 @@
        style="font-style:normal;font-weight:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;white-space:pre;shape-inside:url(#rect11907);display:inline;fill:#f2f2f2;fill-opacity:1;stroke:none"><tspan
          x="610.61719"
          y="461.20976"
-         id="tspan2954"><tspan
+         id="tspan2762"><tspan
            style="font-weight:bold"
-           id="tspan2952">Aligner for query to </tspan></tspan><tspan
+           id="tspan2760">Aligner for query to </tspan></tspan><tspan
          x="610.61719"
          y="477.87639"
-         id="tspan2958"><tspan
+         id="tspan2766"><tspan
            style="font-weight:bold"
-           id="tspan2956">reference alignment</tspan></tspan></text>
+           id="tspan2764">reference alignment</tspan></tspan></text>
     <path
        style="fill:none;stroke:#ff9914;stroke-width:2.6;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 218.75483,172.63764 h 22.92684"
@@ -1696,5 +1706,87 @@
        cx="217.75981"
        cy="172.63763"
        r="2.6458333" />
+    <g
+       id="g1572"
+       transform="translate(-12.07387,28.691984)">
+      <g
+         id="g1564"
+         transform="matrix(0.5625,0,0,0.5625,56.61846,180.22394)">
+        <path
+           id="path1554"
+           d="m 42.079061,32.132807 h -0.824006 v -3.975854 c 0,-0.02492 -0.0039,-0.04977 -0.0072,-0.07489 -0.0013,-0.15788 -0.05152,-0.31294 -0.159615,-0.435801 l -6.616288,-7.557974 c -0.002,-0.0033 -0.0039,-0.0033 -0.0053,-0.0046 -0.03944,-0.04404 -0.08542,-0.08066 -0.13401,-0.112368 -0.01439,-0.0095 -0.02892,-0.01771 -0.04399,-0.02623 -0.04211,-0.02295 -0.08679,-0.04203 -0.132766,-0.05581 -0.01246,-0.0036 -0.02367,-0.0085 -0.03613,-0.0118 -0.04996,-0.0118 -0.101863,-0.01935 -0.154447,-0.01935 h -16.26041 c -0.742518,0 -1.345724,0.603879 -1.345724,1.3458 v 10.928572 h -0.823819 c -1.062186,0 -1.92345,0.860881 -1.92345,1.923447 v 10.002278 c 0,1.061812 0.861264,1.92325 1.92345,1.92325 h 0.823881 v 6.846875 c 0,0.741823 0.603207,1.345767 1.345725,1.345767 h 22.204431 c 0.74183,0 1.345724,-0.603878 1.345724,-1.345767 v -6.846875 h 0.824006 c 1.061875,0 1.923326,-0.861438 1.923326,-1.92325 V 34.056253 c -6.3e-5,-1.062501 -0.861514,-1.923446 -1.923388,-1.923446 z M 17.704899,21.204169 h 15.587524 v 6.885173 c 0,0.371764 0.301604,0.672867 0.67286,0.672867 h 5.944048 v 3.371024 H 17.704899 Z M 39.909393,52.464074 H 17.704899 v -6.482588 h 22.204432 v 6.482588 z"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="scsccccccccssscsssscsssscsscsccsscccccccccc"
+           style="stroke-width:0.327892" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.87778px;line-height:0.01%;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#2b2b2b;fill-opacity:1;stroke:none;stroke-width:0.327892px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="21.31982"
+           y="42.095158"
+           id="text1560"><tspan
+             sodipodi:role="line"
+             x="21.31982"
+             y="42.095158"
+             id="tspan1558"
+             style="stroke-width:0.327892px"><tspan
+               x="21.31982"
+               y="42.095158"
+               style="line-height:1.25;stroke-width:0.327892px"
+               id="tspan1556">tsv</tspan></tspan></text>
+        <path
+           id="path1562"
+           d="m 17.704932,21.189446 h 15.587523 v 6.885173 c 0,0.371764 0.301605,0.672867 0.672861,0.672867 h 5.944048 V 32.11851 H 17.704932 Z M 39.909426,52.449351 H 17.704932 v -6.482587 h 22.204432 v 6.482587 z"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="ccsscccccccccc"
+           style="fill:#2b2b2b;stroke-width:0.327892" />
+      </g>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:center;letter-spacing:0px;text-anchor:middle;stroke-width:0.264583"
+         x="73.192978"
+         y="216.23839"
+         id="text1570"><tspan
+           sodipodi:role="line"
+           id="tspan1566"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.52778px;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="73.192978"
+           y="216.23839">HMM domain</tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.52778px;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="73.192978"
+           y="220.77654"
+           id="tspan1568">output</tspan></text>
+    </g>
+    <path
+       style="fill:none;stroke:#ff9914;stroke-width:2.6;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 60.212232,192.57023 v 22.92682"
+       id="path1578"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#f2f2f2;stroke-width:2.64583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 64.180982,214.9327 h -7.9375"
+       id="path1574"
+       sodipodi:nodetypes="cc"
+       inkscape:label="end"
+       inkscape:export-filename=".\end.svg"
+       inkscape:export-xdpi="200"
+       inkscape:export-ydpi="200" />
+    <circle
+       style="fill:#2b2b2b;stroke:#f2f2f2;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;paint-order:stroke markers fill;stop-color:#000000"
+       id="circle1576"
+       cx="60.518818"
+       cy="193.76602"
+       r="2.6458333" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       x="31.049513"
+       y="194.89897"
+       id="text1582"><tspan
+         sodipodi:role="line"
+         id="tspan1580"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.52778px;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';stroke-width:0.264583"
+         x="31.049513"
+         y="194.89897">hmmdomains</tspan></text>
   </g>
 </svg>
