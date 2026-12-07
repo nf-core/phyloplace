@@ -36,6 +36,10 @@
                 "HMMER_FORMATTSV_TBLOUT": {
                     "gawk": "5.3.1"
                 },
+                "HMMER_HMMDOMAINS": {
+                    "r-base": "4.2.3",
+                    "r-tidyverse": "2.0.0"
+                },
                 "HMMER_HMMEXTRACT": {
                     "hmmsearch": 3.4
                 },
@@ -53,10 +57,10 @@
                 }
             }
         ],
-        "timestamp": "2026-11-18T09:43:39.576544416",
+        "timestamp": "2026-12-07T11:09:37.500839074",
         "meta": {
-            "nf-test": "0.9.4",
-            "nextflow": "26.04.6"
+            "nf-test": "0.9.5",
+            "nextflow": "26.10.7"
         }
     }
 }

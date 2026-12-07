@@ -109,10 +109,8 @@ workflow PHYLOPLACE {
     FASTA_HMMSEARCH_RANK_FASTAS(ch_search_profiles, ch_sequence_fasta, save_domtblout)
 
     //
-    // MODULE: Work out a domain architecture per sequence -- which profile wins each stretch
-    // of it, rather than the sequence as a whole. The per-domain coordinates it needs only
-    // exist when they were asked for, so without them this channel stays empty and the
-    // module doesn't run.
+    // MODULE: Domain architecture per sequence. domain_summary is empty without save_domtblout,
+    // so the module then doesn't run.
     //
     FASTA_HMMSEARCH_RANK_FASTAS.out.domain_summary
         .collect { index -> index[1] }

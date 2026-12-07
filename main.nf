@@ -37,7 +37,7 @@ params {
     taxonomy:                     String? = null
     search_fasta:                 String? = null
     save_domtblout:               Boolean = false
-    domain_max_overlap:            Double = 0.2d
+    domain_max_overlap:           Double = 0.2d
 
     // EPA-ng options
     epang_filter_max:             Integer? = null

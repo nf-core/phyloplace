@@ -1,5 +1,4 @@
-// HMMER_HMMRANK picks the best profile per sequence; this picks the best profile per stretch
-// of sequence, so a multi-domain sequence keeps one hit per domain instead of collapsing to one.
+// Picks the best profile per stretch of sequence, where HMMER_HMMRANK picks one per sequence
 process HMMER_HMMDOMAINS {
     tag "$meta.id"
     label 'process_medium'
@@ -31,11 +30,7 @@ process HMMER_HMMDOMAINS {
     library(tidyr)
     library(stringr)
 
-    # Columns follow HMMER's --domtblout layout; the unused ones still need a name each to
-    # keep the rest aligned, hence d0..d8. Splitting a table produces 23 character columns
-    # for every row of it, so each file is cut down to the dozen typed columns that survive
-    # before the next is read -- holding all of them at full width at once is what makes this
-    # run out of memory on a search with many profiles.
+    # d0..d8 name unused --domtblout columns
 
     read_domtbl <- function(fname) {
         read_fwf(
@@ -61,22 +56,10 @@ process HMMER_HMMDOMAINS {
     }
 
     domains <- bind_rows(lapply(c('${domtblouts.join("','")}'), read_domtbl)) %>%
-        # One hmm file may hold several models, and then the file name alone doesn't say what
-        # matched; only in that case is the model name worth carrying into the label.
+        # An hmm file may hold several models
         group_by(profile) %>%
         mutate(label = if (n_distinct(model) > 1) paste(profile, model, sep = ':') else profile) %>%
         ungroup()
-
-    # Best-scoring first, keeping a hit only where it stays clear of every hit already kept.
-    # A little overlap is allowed, since neighbouring domains commonly share a few residues,
-    # measured against the shorter of the two envelopes so the tolerance means the same for a
-    # short profile as a long one. Envelope, not ali, coordinates: ali bounds stop at the
-    # aligned core and would under-count how much of the sequence a domain really occupies.
-    #
-    # Sorting first leaves each sequence's hits in one contiguous block, already in the order
-    # they need to be considered, so the scan can walk index ranges over plain vectors. Handing
-    # each sequence to a function instead costs milliseconds per sequence, which turns into
-    # hours once a search covers a metagenome's worth of them.
 
     domains <- domains[
         order(
@@ -85,6 +68,7 @@ process HMMER_HMMDOMAINS {
         ),
     ]
 
+    # Envelope coordinates: ali bounds under-count how much sequence a domain occupies
     from   <- domains[['env_from']]
     to     <- domains[['env_to']]
     len    <- to - from + 1L
@@ -123,11 +107,7 @@ process HMMER_HMMDOMAINS {
 
     write_tsv(resolved, '${prefix}.hmmdomains.tsv.gz')
 
-    # A schematic of where the domains sit, for reading rather than parsing -- anything
-    # computed on belongs in the table above. Each dash stands for a twentieth of the
-    # sequence left uncovered, so the picture is comparable between sequences whatever their
-    # length, and any real gap keeps at least one dash rather than rounding away to nothing.
-    # Domains kept despite overlapping leave no gap to draw and simply sit next to each other.
+    # One dash per twentieth of uncovered sequence, at least one per gap
 
     dashes <- function(gap, tlen) {
         ifelse(gap > 0L, pmax(1L, as.integer(round(gap / tlen * 20))), 0L)
