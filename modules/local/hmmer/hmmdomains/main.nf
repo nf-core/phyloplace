@@ -4,9 +4,9 @@ process HMMER_HMMDOMAINS {
     label 'process_medium'
 
     conda "${moduleDir}/environment.yml"
-    container "${ workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container ?
-        'https://depot.galaxyproject.org/singularity/mulled-v2-b2ec1fea5791d428eebb8c8ea7409c350d31dada:a447f6b7a6afde38352b24c30ae9cd6e39df95c4-1' :
-        'quay.io/biocontainers/mulled-v2-b2ec1fea5791d428eebb8c8ea7409c350d31dada:a447f6b7a6afde38352b24c30ae9cd6e39df95c4-1' }"
+    container "${workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
+        ? 'https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/09/091592d745d06c281c369762662c9d3a76d531b080825f3c575eb344525509e9/data'
+        : 'community.wave.seqera.io/library/r-base_r-dplyr_r-readr_r-stringr_r-tidyr:212611794e6c2564'}"
 
     input:
     tuple val(meta), path(domtblouts)   // HMMER_HMMSEARCH.out.domain_summary
@@ -133,11 +133,12 @@ process HMMER_HMMDOMAINS {
         ) %>%
         write_tsv('${prefix}.hmmarchitectures.tsv.gz')
 
+    pkgs <- c('dplyr', 'readr', 'stringr', 'tidyr')
     writeLines(
         c(
             "\\"${task.process}\\":",
             paste0("    r-base: ", paste0(R.Version()[c("major","minor")], collapse = ".")),
-            paste0("    r-tidyverse: ", packageVersion('tidyverse'))
+            paste0("    r-", pkgs, ": ", sapply(pkgs, function(p) as.character(packageVersion(p))))
         ),
         "versions.yml"
     )
@@ -156,7 +157,10 @@ process HMMER_HMMDOMAINS {
     cat <<-END_VERSIONS > versions.yml
     "${task.process}":
         r-base: \$(Rscript -e "cat(strsplit(R.version[['version.string']], ' ')[[1]][3])")
-        r-tidyverse: \$(Rscript -e "cat(as.character(packageVersion('tidyverse')))")
+        r-dplyr: \$(Rscript -e "cat(as.character(packageVersion('dplyr')))")
+        r-readr: \$(Rscript -e "cat(as.character(packageVersion('readr')))")
+        r-stringr: \$(Rscript -e "cat(as.character(packageVersion('stringr')))")
+        r-tidyr: \$(Rscript -e "cat(as.character(packageVersion('tidyr')))")
     END_VERSIONS
     """
 }

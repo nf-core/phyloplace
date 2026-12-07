@@ -106,3 +106,27 @@ authors:
   - "@erikrikarddaniel"
 maintainers:
   - "@erikrikarddaniel"
+containers:
+  docker:
+    linux/amd64:
+      name: community.wave.seqera.io/library/r-base_r-dplyr_r-readr_r-stringr_r-tidyr:212611794e6c2564
+      build_id: bd-212611794e6c2564_1
+      scan_id: sc-43aaba2b5bfa1cf7_1
+    linux/arm64:
+      name: community.wave.seqera.io/library/r-base_r-dplyr_r-readr_r-stringr_r-tidyr:915a4ce2525248ac
+      build_id: bd-915a4ce2525248ac_1
+      scan_id: sc-ae48dad9b43c3154_1
+  singularity:
+    linux/amd64:
+      name: oras://community.wave.seqera.io/library/r-base_r-dplyr_r-readr_r-stringr_r-tidyr:2daff301d5468398
+      build_id: bd-2daff301d5468398_1
+      https: https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/09/091592d745d06c281c369762662c9d3a76d531b080825f3c575eb344525509e9/data
+    linux/arm64:
+      name: oras://community.wave.seqera.io/library/r-base_r-dplyr_r-readr_r-stringr_r-tidyr:6e409d910ef35a75
+      build_id: bd-6e409d910ef35a75_1
+      https: https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/67/67658e2fa5dac7d6f99f2cf711170529de453280ed3218eb7804220e5f4f7045/data
+  conda:
+    linux/amd64:
+      lock_file: modules/local/hmmer/hmmdomains/.conda-lock/linux_amd64-bd-212611794e6c2564_1.txt
+    linux/arm64:
+      lock_file: modules/local/hmmer/hmmdomains/.conda-lock/linux_arm64-bd-915a4ce2525248ac_1.txt
