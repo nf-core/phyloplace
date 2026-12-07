@@ -7,15 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### `Added`
 
-- [#123](https://github.com/nf-core/phyloplace/pull/123) - Domain architectures in "search and place" mode: alongside the per-sequence ranking, `--save_domtblout` now also writes `*.hmmdomains.tsv.gz` and `*.hmmarchitectures.tsv.gz`, picking the best-scoring profile for each stretch of a sequence so that a sequence carrying several domains keeps one hit per domain. The new `--domain_max_overlap` sets how much two hits may overlap and still both be reported ([#89](https://github.com/nf-core/phyloplace/issues/89)) (by @erikrikarddaniel)
+- [#123](https://github.com/nf-core/phyloplace/pull/123) - Domain architectures in "search and place" mode: alongside the per-sequence ranking, `--save_domtblout` now also writes `*.hmmdomains.tsv.gz` and `*.hmmarchitectures.tsv.gz`, picking the best-scoring profile for each stretch of a sequence so that a sequence carrying several domains keeps one hit per domain. The new `--domain_max_overlap` sets how much two hits may overlap and still both be reported ([#89](https://github.com/nf-core/phyloplace/issues/89)) (by @erikrikarddaniel, reviewed by @vagkaratzas)
 
 ### `Fixed`
 
 ### `Changed`
 
+- [#124](https://github.com/nf-core/phyloplace/pull/124) - Update the nf-core utility subworkflows (by @erikrikarddaniel)
 - [#122](https://github.com/nf-core/phyloplace/pull/122) - Add the query-filtering step to the workflow diagram, fix two of its labels, and add a dark-mode version (by @erikrikarddaniel, reviewed by @mashehu)
 
 ### `Dependencies`
+
+| software  | previously | now   |
+| --------- | ---------- | ----- |
+| r-base    |            | 4.5.3 |
+| r-dplyr   |            | 1.2.1 |
+| r-readr   |            | 2.2.0 |
+| r-stringr |            | 1.6.0 |
+| r-tidyr   |            | 1.3.2 |
 
 ### `Deprecated`
 
