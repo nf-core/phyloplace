@@ -210,6 +210,41 @@ Add `--save_domtblout` to also write the per-domain table, as one gzipped `*.dom
 The per-domain table is the only output that carries alignment coordinates, so it is what you need to work out how much of a profile a hit covers, or to find a gene split over several adjacent ORFs where no single ORF covers enough of the profile to be classified on its own.
 Setting the flag also adds coordinate and length columns to the ranked summary in `*.hmmrank.tsv.gz`, which is usually the easier place to read them off; see the [output documentation](output.md) for what each column means.
 
+## Domain architectures
+
+The ranked summary in `*.hmmrank.tsv.gz` answers "which profile fits this sequence best", which is the wrong question for a sequence carrying more than one domain: a protein with two different domains matched by two different profiles collapses to whichever profile scored higher overall, and the second domain disappears.
+Setting `--save_domtblout` therefore also produces a domain-level view, in `*.hmmdomains.tsv.gz` and `*.hmmarchitectures.tsv.gz`, which asks the question per stretch of sequence instead.
+
+Hits are taken best-scoring first, and a weaker hit is kept only where it stays clear of every hit already kept.
+"Clear" allows a little overlap, since neighbouring domains commonly share a few residues, and is measured as a fraction of the shorter of the two envelopes so the tolerance means the same thing for a short profile as for a long one.
+`--domain_max_overlap` sets that fraction, 0.2 by default:
+
+```bash
+--phylosearch_input '[path to samplesheet file]' --search_fasta '[path to fasta file]' --save_domtblout --domain_max_overlap 0.3
+```
+
+Two profiles describing the same domain -- homologous profiles from the same family, say -- overlap almost entirely, so the higher-scoring one takes that stretch and the other is dropped.
+Two genuinely different domains do not overlap, so both survive and the sequence gets a two-element architecture.
+Raise the value towards 1 to keep competing profiles that describe the same stretch, or lower it towards 0 to demand strictly separate domains.
+
+Note that which profile wins is decided per stretch, not per sequence, so one sequence can be claimed by different profiles in different places.
+_Mycolicibacterium smegmatis_ QcrCC carries two cytochrome c domains that both `PF00034` and `PF13442` match, and the two profiles win one domain each; the architecture summary renders that as
+
+```
+accno                   tlen  n_domains  covered  architecture      sketch
+tr|A0R050|A0R050_MYCS2  268   2          153      PF00034|PF13442   ----<PF00034>--<PF13442>---
+```
+
+The `architecture` column is the one to group or join on; the `sketch` is meant for reading, where each dash stands for a twentieth of the sequence no profile claimed.
+
+All hits in the per-domain table take part, including weak ones, and a target's `min_bitscore` does not remove any.
+A sequence can therefore get domains that are only noise.
+A single `score` cutoff applied to `*.hmmdomains.tsv.gz` afterwards removes them, but `i`, `n` and the `architecture`, `n_domains`, `covered` and `sketch` columns still count them, so recompute those from the remaining rows.
+Filtering afterwards on `ievalue`, or with a different cutoff per profile, can leave a stretch empty, since a hit that fails may already have displaced one that would pass.
+
+The label of a domain includes the model name (`profile:model`) only when hits to more than one model of the profile file occur in the run.
+For a file with several models, the same sequence can thus be labelled differently in two runs, so compare such runs on the `profile` and `model` columns instead.
+
 ## Placements kept per query sequence
 
 EPA-ng keeps at most seven placements for each query sequence, and discards those with a likelihood weight ratio below 0.01.
