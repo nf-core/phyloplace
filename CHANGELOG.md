@@ -3,7 +3,7 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## v2.4.1dev - [yyyy-mm-dd]
+## v2.5.0 - [yyyy-mm-dd]
 
 ### `Added`
 
@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### `Fixed`
 
-- [#125](https://github.com/nf-core/phyloplace/pull/125) - Documentation: describe the domain architecture step in the README, the parameter help and the workflow diagram, remove template text about outputs that the pipeline does not produce from the output page, and correct the references in the methods description, which now cites Biopython and no longer lists four references twice (by @erikrikarddaniel)
+- [#125](https://github.com/nf-core/phyloplace/pull/125) - Documentation: describe the domain architecture step in the README, the parameter help and the workflow diagram, remove template text about outputs that the pipeline does not produce from the output page, and correct the references in the methods description, which now cites Biopython and no longer lists four references twice (by @erikrikarddaniel, reviewed by @mashehu)
 
 ### `Changed`
 
