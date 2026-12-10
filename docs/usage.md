@@ -207,7 +207,7 @@ Add `--save_domtblout` to also write the per-domain table, as one gzipped `*.dom
 --phylosearch_input '[path to target sheet file]' --search_fasta '[path to fasta file]' --save_domtblout
 ```
 
-The per-domain table is the only output that carries alignment coordinates, so it is what you need to work out how much of a profile a hit covers, or to find a gene split over several adjacent ORFs where no single ORF covers enough of the profile to be classified on its own.
+The per-domain table is the only `hmmsearch` output that carries alignment coordinates, so it is what you need to work out how much of a profile a hit covers, or to find a gene split over several adjacent ORFs where no single ORF covers enough of the profile to be classified on its own.
 Setting the flag also adds coordinate and length columns to the ranked summary in `*.hmmrank.tsv.gz`, which is usually the easier place to read them off; see the [output documentation](output.md) for what each column means.
 
 ## Domain architectures
@@ -220,7 +220,7 @@ Hits are taken best-scoring first, and a weaker hit is kept only where it stays 
 `--domain_max_overlap` sets that fraction, 0.2 by default:
 
 ```bash
---phylosearch_input '[path to samplesheet file]' --search_fasta '[path to fasta file]' --save_domtblout --domain_max_overlap 0.3
+--phylosearch_input '[path to target sheet file]' --search_fasta '[path to fasta file]' --save_domtblout --domain_max_overlap 0.3
 ```
 
 Two profiles describing the same domain -- homologous profiles from the same family, say -- overlap almost entirely, so the higher-scoring one takes that stretch and the other is dropped.
@@ -247,7 +247,7 @@ For a file with several models, the same sequence can thus be labelled different
 
 ## Placements kept per query sequence
 
-EPA-ng keeps at most seven placements for each query sequence, and discards those with a likelihood weight ratio below 0.01.
+EPA-NG keeps at most seven placements for each query sequence, and discards those with a likelihood weight ratio below 0.01.
 A query sequence whose weight is spread over many branches, for example a short or divergent one, therefore keeps placements that add up to far less than 1.
 The accumulated likelihood weight (`aLWR`) that `gappa examine assign` reports in the `*.taxonomy.*` files then stays low, even when all the kept placements are in the same clade.
 The normalised fraction (`afract` in `*.taxonomy.per_query.tsv`) is not affected.
@@ -258,8 +258,8 @@ To keep more of the weight, use `--epang_filter_max` and `--epang_filter_acc_lwr
 --epang_filter_max 20 --epang_filter_acc_lwr 0.99
 ```
 
-`--epang_filter_acc_lwr` sets the accumulated weight after which EPA-ng discards further placements of a query sequence, and `--epang_filter_max` the most it keeps, so raise both to see an effect.
-Neither is set by default, which leaves EPA-ng's own limits.
+`--epang_filter_acc_lwr` sets the accumulated weight after which EPA-NG discards further placements of a query sequence, and `--epang_filter_max` the most it keeps, so raise both to see an effect.
+Neither is set by default, which leaves EPA-NG's own limits.
 They apply to all placements of a run, not to single rows of a sample or target sheet.
 More placements make the `*.jplace.gz` files and the Gappa results larger.
 

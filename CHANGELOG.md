@@ -11,9 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### `Fixed`
 
+- [#125](https://github.com/nf-core/phyloplace/pull/125) - Documentation: describe the domain architecture step in the README, the parameter help and the workflow diagram, remove template text about outputs that the pipeline does not produce from the output page, and correct the references in the methods description, which now cites Biopython and no longer lists four references twice (by @erikrikarddaniel)
+
 ### `Changed`
 
-- [#124](https://github.com/nf-core/phyloplace/pull/124) - Update the nf-core utility subworkflows (by @erikrikarddaniel)
+- [#124](https://github.com/nf-core/phyloplace/pull/124) - Update the nf-core utility subworkflows (by @erikrikarddaniel, reviewed by @FelixKrueger)
 - [#122](https://github.com/nf-core/phyloplace/pull/122) - Add the query-filtering step to the workflow diagram, fix two of its labels, and add a dark-mode version (by @erikrikarddaniel, reviewed by @mashehu)
 
 ### `Dependencies`

@@ -49,7 +49,7 @@
                 "save_domtblout": {
                     "type": "boolean",
                     "description": "Save the per-domain hit table (`--domtblout`) from hmmsearch.",
-                    "help_text": "In \"search and place\" mode, also write hmmsearch's per-domain hit table, one gzipped `*.domtbl.gz` file per profile, to the `hmmer` output directory. Unlike the per-sequence table, this one carries alignment coordinates for each domain, which are needed to work out profile coverage or to find genes split over several ORFs.",
+                    "help_text": "In \"search and place\" mode, also write hmmsearch's per-domain hit table, one gzipped `*.domtbl.gz` file per profile, to the `hmmer` output directory. Unlike the per-sequence table, this one carries alignment coordinates for each domain, which are needed to work out profile coverage or to find genes split over several ORFs. It also adds coordinate columns to the ranked summary (`*.hmmrank.tsv.gz`) and writes the domain architecture tables (`*.hmmdomains.tsv.gz` and `*.hmmarchitectures.tsv.gz`).",
                     "fa_icon": "fas fa-table"
                 },
                 "domain_max_overlap": {
