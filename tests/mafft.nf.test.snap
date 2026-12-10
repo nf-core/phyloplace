@@ -28,7 +28,7 @@
                     "pigz": 2.8
                 },
                 "Workflow": {
-                    "nf-core/phyloplace": "v2.4.1dev"
+                    "nf-core/phyloplace": "v2.5.0"
                 }
             },
             [
