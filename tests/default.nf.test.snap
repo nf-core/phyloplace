@@ -28,7 +28,7 @@
                     "gappa": "0.9.0"
                 },
                 "Workflow": {
-                    "nf-core/phyloplace": "v2.5.0"
+                    "nf-core/phyloplace": "v2.5.1dev"
                 }
             },
             [

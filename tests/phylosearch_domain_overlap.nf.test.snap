@@ -59,7 +59,7 @@
                     "seqtk": "1.4-r122"
                 },
                 "Workflow": {
-                    "nf-core/phyloplace": "v2.5.0"
+                    "nf-core/phyloplace": "v2.5.1dev"
                 }
             }
         ],
