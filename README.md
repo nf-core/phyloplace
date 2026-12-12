@@ -33,7 +33,7 @@ This ensures that the pipeline runs on AWS, has sensible resource allocation def
 
 ## Pipeline summary
 
-1. Optionally: Search a fasta file with a set of [`HMMER`](http://hmmer.org/) profiles. Best hits for each profile will be passed to the steps below.
+1. Optionally: Search a fasta file with a set of [`HMMER`](http://hmmer.org/) profiles. Best hits for each profile will be passed to the steps below. With `--save_domtblout`, the domain architecture of each sequence is also reported.
 2. Align query sequences to the reference alignment using either [`HMMER`](http://hmmer.org/), [`clustalo`](http://www.clustal.org/omega/) or [`MAFFT`](https://mafft.cbrc.jp/alignment/software/).
 3. Drop query sequences that [`EPA-NG`](https://github.com/Pbdas/epa-ng) cannot place, and optionally those that cover too little of the reference alignment.
 4. Place query sequences in reference phylogeny with [`EPA-NG`](https://github.com/Pbdas/epa-ng).
@@ -43,7 +43,10 @@ This ensures that the pipeline runs on AWS, has sensible resource allocation def
 Input sequence, profile, tree and taxonomy files may be gzipped.
 
 <p align="center">
-    <img src="docs/images/phyloplace_workflow.png" alt="nf-core/phyloplace workflow overview" width="60%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/phyloplace_workflow_dark.svg">
+    <img src="docs/images/phyloplace_workflow_light.svg" alt="nf-core/phyloplace workflow overview" width="60%">
+  </picture>
 </p>
 
 ## Usage

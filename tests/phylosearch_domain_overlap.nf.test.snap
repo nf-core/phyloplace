@@ -1,0 +1,72 @@
+{
+    "-profile test_phylosearch_input --domain_max_overlap 1": {
+        "content": [
+            {
+                "CLUSTALO_ALIGN": {
+                    "clustalo": "1.2.4",
+                    "pigz": 2.8
+                },
+                "CUSTOM_RESOLVETAXONOMY": {
+                    "biopython": 1.84
+                },
+                "DUCKDB_TABLE2PARQUET_DOMTBLOUT": {
+                    "duckdb": "1.5.5"
+                },
+                "DUCKDB_TABLE2PARQUET_TBLOUT": {
+                    "duckdb": "1.5.5"
+                },
+                "EPANG_FILTERQUERY": {
+                    "gawk": "5.3.1"
+                },
+                "EPANG_PLACE": {
+                    "epa-ng": "0.3.8"
+                },
+                "EPANG_SPLIT_CLUSTALO": {
+                    "epa-ng": "0.3.8"
+                },
+                "GAPPA_ASSIGN": {
+                    "gappa": "0.9.0"
+                },
+                "GAPPA_GRAFT": {
+                    "gappa": "0.9.0"
+                },
+                "GAPPA_HEATTREE": {
+                    "gappa": "0.9.0"
+                },
+                "HMMER_FORMATTSV_DOMTBLOUT": {
+                    "gawk": "5.3.1"
+                },
+                "HMMER_FORMATTSV_TBLOUT": {
+                    "gawk": "5.3.1"
+                },
+                "HMMER_HMMDOMAINS": {
+                    "r-base": "4.5.3",
+                    "r-dplyr": "1.2.1",
+                    "r-readr": "2.2.0",
+                    "r-stringr": "1.6.0",
+                    "r-tidyr": "1.3.2"
+                },
+                "HMMER_HMMEXTRACT": {
+                    "hmmsearch": 3.4
+                },
+                "HMMER_HMMRANK": {
+                    "duckdb": "1.5.5"
+                },
+                "HMMER_HMMSEARCH": {
+                    "hmmer": 3.4
+                },
+                "SEQTK_SUBSEQ": {
+                    "seqtk": "1.4-r122"
+                },
+                "Workflow": {
+                    "nf-core/phyloplace": "v2.5.0"
+                }
+            }
+        ],
+        "timestamp": "2026-12-07T12:47:35.129824058",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "26.10.7"
+        }
+    }
+}

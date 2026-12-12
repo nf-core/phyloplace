@@ -121,7 +121,7 @@ file was supplied — joined back in from the original data channel), and
 `GAPPA_EXAMINEHEATTREE` (SVG heat tree).
 
 **Local vs nf-core modules/subworkflows**: the only pipeline-local components are
-`modules/local/hmmer/hmmextract` and `subworkflows/local/utils_nfcore_phyloplace_pipeline`.
+`modules/local/hmmer/hmmextract`, `modules/local/hmmer/hmmdomains` and `subworkflows/local/utils_nfcore_phyloplace_pipeline`.
 Everything under `modules/nf-core/` and `subworkflows/nf-core/` is vendored nf-core community
 code, tracked in `modules.json`, and must be changed upstream in nf-core/modules and pulled in
 with `nf-core modules update` / `nf-core subworkflows update` rather than edited by hand.

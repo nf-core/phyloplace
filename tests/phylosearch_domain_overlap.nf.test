@@ -1,0 +1,24 @@
+nextflow_pipeline {
+
+    name "Test pipeline"
+    script "../main.nf"
+    tag "pipeline"
+    profile "test_phylosearch_input"
+
+    test("-profile test_phylosearch_input --domain_max_overlap 1") {
+
+        when {
+            params {
+                outdir = "$outputDir"
+                domain_max_overlap = 1
+            }
+        }
+
+        then {
+            assert workflow.success
+            assert snapshot(removeNextflowVersion("$outputDir/pipeline_info/nf_core_phyloplace_software_mqc_versions.yml")).match()
+            // The 16S profiles match the same stretch, so only a raised limit keeps more than one
+            assert path("$outputDir/hmmer/rank.hmmarchitectures.tsv.gz").linesGzip.drop(1).any { it.split('\t')[4].contains('|') }
+        }
+    }
+}
